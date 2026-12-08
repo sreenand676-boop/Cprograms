@@ -1,18 +1,29 @@
 #include <stdio.h>
 int main()
 {
-float m1, m2, m3, total, avg;
-printf("Enter 3 marks: ");
-scanf("%f%f%f", &m1, &m2, &m3);
-total = m1 + m2 + m3;
-printf("Total marks = %.2f\n", total);
-avg = total / 3;
-printf("Average = %.2f\n", avg);
-if (avg >= 40)
+    float m1, m2, m3, total, avg;
+    printf("Enter 3 marks: ");
+    scanf("%f%f%f", &m1, &m2, &m3);
+    total = m1 + m2 + m3;
+    printf("Total marks = %.2f\n", total);
+    avg = total / 3;
+    printf("Average = %.2f\n", avg);
+
+    if (avg >= 75)
+    {
+        printf("A grade \n");
+    }
+    else if (avg>=60)
 {
-printf("Passed\n");
+printf("B grade\n");
 }
-else
-printf("Failed\n");
+else if  (avg>=45)
+{
+printf("C grade\n");
+}
+else 
+{
+    printf("failed\n");
+}
 return 0;
 }
